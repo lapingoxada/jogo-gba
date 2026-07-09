@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>Emulador GBA</title>
+</head>
+<body style="margin:0; background-color:black;">
+    <div style="width:100vw; height:100vh; max-width:100%">
+        <div id="game"></div>
+    </div>
+
+    <script>
+        EJS_player = '#game';
+        EJS_core = 'gba';
+        // SUBSTITUI "pokemon.gba" PELO NOME EXATO DO TEU JOGO:
+        EJS_gameUrl = 'pokemon-firered.gba'; 
+        EJS_pathtodata = 'https://raw.githack.com/EmulatorJS/EmulatorJS/main/data/';
+    </script>
+    <script src="https://raw.githack.com/EmulatorJS/EmulatorJS/main/data/loader.js"></script>
+</body>
+</html>
